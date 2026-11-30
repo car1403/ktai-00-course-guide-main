@@ -1,3 +1,5 @@
+from myfunction import factory_sum
+
 print("START")
 
 
@@ -15,9 +17,7 @@ while(True):
     elif cmd == "fac":
         print("숫자 한개를 입력 합니다.")
         num = int(input("숫자 한개 입력:"))
-        total = 0
-        for data in range[1: num+1]:
-            total += data
-        print(total)
+        total = factory_sum(num)
+        print(f"결과는 : {total}")
 
 print("END")
