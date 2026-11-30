@@ -29,14 +29,15 @@ while(True):
     elif cmd == "all":
         print("모든 고개정보 조회")
         result = getall_customer()
-        # 모든 고객정보를 다음과 같이 출력 하시오
-        # 아이디    이름  나이
-        # 100100  이말숙  30
-        # 100200  김말숙  40
+        total = 0
         print(f"아이디\t\t이름")
         for cust in result:
-            print(cust)
+            total += cust["age"]
+            print(f"{cust["cust_id"]}\t\t{cust["name"]}")
 
-
+        # 고객 나이 평균을 출력 하시오 
+        print(total)
+        print(total/len(result))
+        
 
 print("END")
