@@ -30,8 +30,20 @@ def select_one(id:str):
         if cust["id"] == id:
             return cust
 
-def delete():
-    print()
+def delete(id:str):
+    # 삭제 하고자 하는 id 가 없는지를 먼저 검사
+    for cust in cust_db:
+        if cust["id"] == id:
+            break
+        else:
+            return None
+
+    # 해당 id를 삭제
+    for index, cust in enumerate(cust_db):
+        if cust["id"] == id:
+            cust_db.pop(index)
+            return cust
+
 
 def update(id:str, name:str, age:int, level:int):
     for cust in cust_db:

@@ -49,7 +49,11 @@ def delete():
     print("--------------------")
     print("고객 삭제 화면")
     id = input("삭제 할 ID 입력:")
-    remove(id)
+    cust = remove(id)
+    if cust == None:
+        print("삭제할 정보가 없습니다.")
+    else:
+        print(f"{cust['id']}님 삭제 했습니다.")
 
 # 5. 고객 수정 화면
 def update():
