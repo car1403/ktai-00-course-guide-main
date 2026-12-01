@@ -36,9 +36,11 @@ def create():
 def getall():
     print("--------------------")
     print("고객 전체조회 화면")
-    
-    cust_list = select_all()
-    for cust in cust_list:
+    # 2개가 나와야 한다( 고객리스트, 나이평균)
+    result = select_all()
+
+    print(result["avg"])
+    for cust in result["custs"]:
         print(cust["id"], cust["name"], set_level(cust["level"]) )
 
 

@@ -23,7 +23,11 @@ def insert(id:str, name:str, age:int, level:int):
 
 def select_all():
     """ 모든 고객정보를 리턴 """
-    return cust_db
+    result = dict()
+    result["avg"] = 40
+    result["custs"] = cust_db
+    
+    return result 
 
 def select_one(id:str):
     """ 한명의 고객정보를 리턴 """
