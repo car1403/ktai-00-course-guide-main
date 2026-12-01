@@ -16,6 +16,7 @@ def menu():
     print("3. 고객조회")
     print("4. 고객삭제")
     print("5. 고객수정")
+    print("6. 이름조회")
 
 # 1. 고객등록 화면
 def create():
@@ -50,7 +51,7 @@ def get():
     if cust == None:
         print("존재 하지 않습니다.")
     else:
-        print(f"{cust['id']}\t{cust['name']}\t{cust['level']}")
+        print(f"{cust['id']}\t{cust['name']}\t{ set_level(cust['level'])  }")
 
 # 4. 고객 삭제 화면
 def delete():
@@ -97,6 +98,8 @@ def app():
             delete()
         elif cmd == "5":
             update()
+        elif cmd == "6":
+            search()
 
 if __name__=="__main__":
     print("start")
