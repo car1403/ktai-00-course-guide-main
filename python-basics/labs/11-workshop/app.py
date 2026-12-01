@@ -1,5 +1,13 @@
 from db import insert, select_all, select_one, delete as remove, update as modify
 
+def set_level(level:int):
+    if level == 1:
+        return "Gold"
+    elif level == 2:
+        return "Silver"
+    else:
+        return "Bronze"
+
 # Menu 화면
 def menu():
     print("고객관리 App")
@@ -30,7 +38,7 @@ def getall():
     
     cust_list = select_all()
     for cust in cust_list:
-        print(f"{cust['id']}\t{cust['name']}\t{cust['level']}")
+        print(cust["id"], cust["name"], set_level(cust["level"]) )
 
 
 # 3. 고객 한명 조회 화면
