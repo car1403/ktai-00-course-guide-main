@@ -20,4 +20,12 @@ print(cust_db)
 # 전체조회 출력
 # id, name, level
 for cust in cust_db:
-    print(f"{cust['id']},{cust['name']},{cust['level']}")
+    print(f"{cust['id']}\t{cust['name']}\t{cust['level']}")
+
+# ID가 id001 인 사용자 조회
+for cust in cust_db:
+    if cust["id"] == "id001":
+        print(f"{cust['id']}\t{cust['name']}\t{cust['level']}")
+
+# ID가 id002 인 사용자의 이름은 이말자로 변경 나이는 50 변경 
+# 레벨은 3으로 변경
