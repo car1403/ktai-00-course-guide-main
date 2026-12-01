@@ -19,7 +19,9 @@ def select_all():
     return cust_db
 
 def select_one(id:str):
-    print()
+    for cust in cust_db:
+        if cust["id"] == id:
+            return cust
 
 def delete():
     print()

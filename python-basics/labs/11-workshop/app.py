@@ -35,6 +35,7 @@ def get():
     print("고객 한명 조회 화면")
     id = input("ID 입력:")
     cust = select_one(id)
+    print(f"{cust['id']}\t{cust['name']}\t{cust['level']}")
 
 # 4. 고객 삭제 화면
 def delete():
