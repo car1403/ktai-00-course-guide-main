@@ -84,7 +84,7 @@ def search():
     name = input("수정할 Name 입력:")
     cust_list = search_name(name)
     if cust_list == None:
-        print("정보 없습니다.")
+        print("고객을 찾을수 없습니다")
     else:
         for cust in cust_list:
             print(f"{cust['id']} {cust['name']}")
