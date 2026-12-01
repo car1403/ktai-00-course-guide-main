@@ -17,7 +17,11 @@ def create():
     name = input("Name 입력:")
     age = input("Age 입력:")
     level = input("Level 입력:")
-    insert(id, name, age, level)
+    cust = insert(id, name, age, level)
+    if cust == None:
+        print(f"{id} 고객이 이미 존재합니다.")
+    else:
+        print(f"{cust['name']}님 가입 완료")
 
 # 2. 고객 전체조회 화면
 def getall():
@@ -54,7 +58,10 @@ def update():
     age = input("수정할 Age 입력:")
     level = input("수정할 Level 입력:")
     cust = modify(id, name, age, level)
-    print(f"cust['name']님 정보가 수정 되었습니다.")
+    if cust == None:
+        print("수정정보 없습니다.")
+    else:
+        print(f"{cust['name']}님 정보가 수정 되었습니다.")
 
 
 # Main 화면

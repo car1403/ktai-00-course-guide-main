@@ -6,13 +6,19 @@ cust_db = [
 
 def insert(id:str, name:str, age:int, level:int):
     """ 사용자 정보를 입력 합니다. """
+
+    for c in cust_db:
+        if c["id"] == id:
+            return None
+
     cust = dict()
     cust["id"] = id
     cust["name"] = name
     cust["age"] = age
     cust["level"] = level
     cust_db.append(cust)
-    print(f"{len(cust_db)}입력 완료")
+    return cust
+
 
 def select_all():
     """ 모든 고객정보를 리턴 """
