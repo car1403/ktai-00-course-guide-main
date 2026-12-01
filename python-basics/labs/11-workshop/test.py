@@ -15,6 +15,13 @@ cust2["age"] = 20
 cust2["level"] = 2 
 cust_db.append(cust2)
 
+cust3 = dict()
+cust3["id"] = "id003"
+cust3["name"] = "김숙"
+cust3["age"] = 40
+cust3["level"] = 2 
+cust_db.append(cust3)
+
 print(cust_db)
 
 # 전체조회 출력
@@ -36,3 +43,10 @@ for cust in cust_db:
         cust["level"] = 3
 
 print(cust_db)
+
+
+input_id = "id002"
+
+for index, cus in enumerate(cust_db):
+    if cus["id"] == input_id:
+        cust_db.pop(index)

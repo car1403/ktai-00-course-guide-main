@@ -15,8 +15,8 @@ def create():
     print("고객등록 화면")
     id = input("Id 입력:")
     name = input("Name 입력:")
-    age = input("Age 입력:")
-    level = input("Level 입력:")
+    age = int(input("Age 입력:"))
+    level = int(input("Level 입력:"))
     cust = insert(id, name, age, level)
     if cust == None:
         print(f"{id} 고객이 이미 존재합니다.")
@@ -48,6 +48,8 @@ def get():
 def delete():
     print("--------------------")
     print("고객 삭제 화면")
+    id = input("삭제 할 ID 입력:")
+    remove(id)
 
 # 5. 고객 수정 화면
 def update():

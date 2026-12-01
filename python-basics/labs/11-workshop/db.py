@@ -6,7 +6,7 @@ cust_db = [
 
 def insert(id:str, name:str, age:int, level:int):
     """ 사용자 정보를 입력 합니다. """
-
+    print(type(age), type(level))
     for c in cust_db:
         if c["id"] == id:
             return None
