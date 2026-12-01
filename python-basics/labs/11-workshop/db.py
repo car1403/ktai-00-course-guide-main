@@ -1,4 +1,8 @@
-cust_db = []
+cust_db = [
+    {"id":"id001","name":"이말숙","age":10,"level":1},
+    {"id":"id002","name":"김말숙","age":20,"level":2},
+    {"id":"id003","name":"장말숙","age":30,"level":3},
+]
 
 def insert(id:str, name:str, age:int, level:int):
     """ 사용자 정보를 입력 합니다. """
@@ -11,9 +15,10 @@ def insert(id:str, name:str, age:int, level:int):
     print(f"{len(cust_db)}입력 완료")
 
 def select_all():
-    print()
+    """ 모든 고객정보를 리턴 """
+    return cust_db
 
-def select_one():
+def select_one(id:str):
     print()
 
 def delete():

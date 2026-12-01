@@ -1,4 +1,4 @@
-from db import insert
+from db import insert, select_all, select_one, delete as remove, update as modify
 
 # Menu 화면
 def menu():
@@ -23,11 +23,18 @@ def create():
 def getall():
     print("--------------------")
     print("고객 전체조회 화면")
+    
+    cust_list = select_all()
+    for cust in cust_list:
+        print(f"{cust['id']}\t{cust['name']}\t{cust['level']}")
 
-# 3. 고객 조회 화면
+
+# 3. 고객 한명 조회 화면
 def get():
     print("--------------------")
-    print("고객 조회 화면")
+    print("고객 한명 조회 화면")
+    id = input("ID 입력:")
+    cust = select_one(id)
 
 # 4. 고객 삭제 화면
 def delete():
