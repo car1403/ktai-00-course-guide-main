@@ -78,6 +78,8 @@ def update():
     else:
         print(f"{cust['name']}님 정보가 수정 되었습니다.")
 
+def search():
+    print()
 
 # Main 화면
 def app():
