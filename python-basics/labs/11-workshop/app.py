@@ -11,6 +11,10 @@ def menu():
 def create():
     print("--------------------")
     print("고객등록 화면")
+    id = input("Id 입력:")
+    name = input("Name 입력:")
+    age = input("Age 입력:")
+    level = input("Level 입력:")
 
 # 2. 고객 전체조회 화면
 def getall():
