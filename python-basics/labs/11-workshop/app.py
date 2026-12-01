@@ -43,15 +43,15 @@ def app():
             print("Bye")
             break
         elif cmd == "1":
-            print("고객 등록 화면")
+            create()
         elif cmd == "2":
-            print("고객 전체조회 화면")
+            getall()
         elif cmd == "3":
-            print("고객 조회 화면")
+            get()
         elif cmd == "4":
-            print("고객 삭제 화면")
+            delete()
         elif cmd == "5":
-            print("고객 수정 화면")
+            update()
 
 if __name__=="__main__":
     print("start")
