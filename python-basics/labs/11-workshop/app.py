@@ -1,4 +1,4 @@
-from db import insert, select_all, select_one, delete as remove, update as modify
+from db import insert, select_all, select_one, delete as remove, update as modify, search as search_name
 
 def set_level(level:int):
     if level == 1:
@@ -79,7 +79,15 @@ def update():
         print(f"{cust['name']}님 정보가 수정 되었습니다.")
 
 def search():
-    print()
+    print("--------------------")
+    print("이름 검색 화면")
+    name = input("수정할 Name 입력:")
+    cust_list = search_name(name)
+    if cust_list == None:
+        print("정보 없습니다.")
+    else:
+        for cust in cust_list:
+            print(f"{cust['id']} {cust['name']}")
 
 # Main 화면
 def app():

@@ -53,4 +53,16 @@ def update(id:str, name:str, age:int, level:int):
             cust["age"] = age
             cust["level"] = level
             return cust
-            
+
+
+def search(name:str):
+    cust_list = list()
+
+    for cust in cust_db:
+        if cust["name"] == name:
+            cust_list.append(cust)
+
+    if len(cust_list) == 0:
+        return None
+    else:
+        return cust_list
