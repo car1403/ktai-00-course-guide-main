@@ -19,6 +19,7 @@ def select_all():
     return cust_db
 
 def select_one(id:str):
+    """ 한명의 고객정보를 리턴 """
     for cust in cust_db:
         if cust["id"] == id:
             return cust
@@ -26,5 +27,11 @@ def select_one(id:str):
 def delete():
     print()
 
-def update():
-    print()
+def update(id:str, name:str, age:int, level:int):
+    for cust in cust_db:
+        if cust["id"] == id:
+            cust["name"] = name
+            cust["age"] = age
+            cust["level"] = level
+            return cust
+            

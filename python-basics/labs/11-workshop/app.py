@@ -35,7 +35,10 @@ def get():
     print("고객 한명 조회 화면")
     id = input("ID 입력:")
     cust = select_one(id)
-    print(f"{cust['id']}\t{cust['name']}\t{cust['level']}")
+    if cust == None:
+        print("존재 하지 않습니다.")
+    else:
+        print(f"{cust['id']}\t{cust['name']}\t{cust['level']}")
 
 # 4. 고객 삭제 화면
 def delete():
@@ -46,6 +49,12 @@ def delete():
 def update():
     print("--------------------")
     print("고객 수정 화면")
+    id = input("수정할 Id 입력:")
+    name = input("수정할 Name 입력:")
+    age = input("수정할 Age 입력:")
+    level = input("수정할 Level 입력:")
+    cust = modify(id, name, age, level)
+    print(f"cust['name']님 정보가 수정 되었습니다.")
 
 
 # Main 화면
