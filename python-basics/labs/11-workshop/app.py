@@ -1,3 +1,5 @@
+from db import insert
+
 # Menu 화면
 def menu():
     print("고객관리 App")
@@ -15,6 +17,7 @@ def create():
     name = input("Name 입력:")
     age = input("Age 입력:")
     level = input("Level 입력:")
+    insert(id, name, age, level)
 
 # 2. 고객 전체조회 화면
 def getall():

@@ -29,3 +29,10 @@ for cust in cust_db:
 
 # ID가 id002 인 사용자의 이름은 이말자로 변경 나이는 50 변경 
 # 레벨은 3으로 변경
+for cust in cust_db:
+    if cust["id"] == "id002":
+        cust["name"] = "이말자"
+        cust["age"] = 50
+        cust["level"] = 3
+
+print(cust_db)
