@@ -5,6 +5,7 @@ def send_llm(json_text:str):
     result["response"] = "오늘 날씨 좋다"
     result["token"] = 10.2
     json_result = json.dumps(result, ensure_ascii=False)
+    # JSON
     return json_result
 
 def request(text:str):
@@ -29,7 +30,9 @@ def app():
             break
         else:
             print(f"당신의 질문은: {cmd}")
-
+            json_result = request(cmd)
+            dict_result = json.loads(json_result)
+            print(f"LLM 답변: {dict_result['response']} ")
 
 if __name__=="__main__":
     app()
